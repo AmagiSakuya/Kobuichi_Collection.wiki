@@ -11,7 +11,7 @@
 年份 | 备注 |
 ---------|----------|
 [2006年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2006%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 1个未收
-[2007年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2007%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 6个未收
+[2007年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2007%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 5个未收
 [2008年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2008%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 5个未收
 [2009年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2009%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 11个未收
 [2010年](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/2010%E5%B9%B4%E5%AE%9E%E4%BD%93%E5%95%86%E5%93%81%E7%B1%BB)| 1个未收
