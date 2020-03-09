@@ -1,6 +1,6 @@
 # こぶいち收藏 
 
-[昨夜丶](https://twitter.com/Sakuya_fm)的[こぶいち](https://twitter.com/kobuichi)收藏Wiki。你可以在->[这里](https://github.com/AmagiSakuya/Kobuichi_Collection/issues)参与讨论。
+昨夜丶的（[@こぶいち](https://twitter.com/kobuichi)）收藏Wiki。你可以在->[这里](https://github.com/AmagiSakuya/Kobuichi_Collection/issues)参与讨论。
 
 暂不重点整理エロゲ相关（スタジオメビウス / TEAM-EXODUS/ ゆずソフト）ラノベ相关（ 緋弾 / これゾン / 記憶の森のエリス / いもうとドラゴン! / お嬢様と無人島! 葉っぱ水着パラダイス / ビンボーだってプリンセス!），由于是收图向，不会特别关心商品形式，优先画集。
 
