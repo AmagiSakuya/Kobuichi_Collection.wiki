@@ -1,0 +1,1 @@
+[首页](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki)
