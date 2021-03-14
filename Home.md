@@ -11,6 +11,7 @@
 ## 目录
 
 - 01.雑誌 、店舗、イベント、コラボ&ゲスト
+    - [2005](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/01.%E9%9B%91%E8%AA%8C%20%E3%80%81%E5%BA%97%E8%88%97%E3%80%81%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%81%E3%82%B3%E3%83%A9%E3%83%9C%26%E3%82%B2%E3%82%B9%E3%83%88%232005)
     - [2006](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/01.%E9%9B%91%E8%AA%8C%20%E3%80%81%E5%BA%97%E8%88%97%E3%80%81%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%81%E3%82%B3%E3%83%A9%E3%83%9C%26%E3%82%B2%E3%82%B9%E3%83%88%232006)
     - [2007](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/01.%E9%9B%91%E8%AA%8C%20%E3%80%81%E5%BA%97%E8%88%97%E3%80%81%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%81%E3%82%B3%E3%83%A9%E3%83%9C%26%E3%82%B2%E3%82%B9%E3%83%88%232007)
     - [2008](https://github.com/AmagiSakuya/Kobuichi_Collection/wiki/01.%E9%9B%91%E8%AA%8C%20%E3%80%81%E5%BA%97%E8%88%97%E3%80%81%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%81%E3%82%B3%E3%83%A9%E3%83%9C%26%E3%82%B2%E3%82%B9%E3%83%88%232008)
